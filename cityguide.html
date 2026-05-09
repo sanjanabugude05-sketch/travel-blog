@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>City Guide</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500&family=Caveat:wght@700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#f6efe4;
+    font-family:'Poppins',sans-serif;
+    overflow-x:hidden;
+}
+
+/* NAVBAR */
+
+nav{
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:30px 70px;
+}
+
+.logo{
+    font-size:55px;
+    font-family:'Caveat',cursive;
+    color:#1f1f1f;
+    font-weight:bold;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:45px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:#222;
+    font-size:15px;
+    letter-spacing:1px;
+    position:relative;
+}
+
+nav ul li a::after{
+    content:'';
+    width:0%;
+    height:2px;
+    background:#556b2f;
+    position:absolute;
+    bottom:-8px;
+    left:0;
+    transition:0.4s;
+}
+
+nav ul li a:hover::after{
+    width:100%;
+}
+
+/* MAIN */
+
+.city-guide{
+    width:100%;
+    min-height:100vh;
+    padding:20px 60px 80px;
+    position:relative;
+}
+
+/* TITLE */
+
+.heading{
+    text-align:center;
+    margin-bottom:60px;
+}
+
+.heading span{
+    font-family:'Caveat',cursive;
+    color:#8c7558;
+    font-size:42px;
+}
+
+.heading h1{
+    font-size:110px;
+    font-family:'Playfair Display',serif;
+    color:#2a1d12;
+    letter-spacing:3px;
+}
+
+.heading p{
+    margin-top:10px;
+    color:#666;
+    font-size:18px;
+}
+
+/* CARD GRID */
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:30px;
+}
+
+/* CARD */
+
+.card{
+    background:white;
+    border-radius:22px;
+    overflow:hidden;
+    box-shadow:0 10px 30px rgba(0,0,0,0.12);
+    transition:0.4s;
+    position:relative;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card img{
+    width:100%;
+    height:420px;
+    object-fit:cover;
+}
+
+/* CONTENT */
+
+.content{
+    padding:28px;
+    text-align:center;
+    position:relative;
+}
+
+.icon{
+    width:80px;
+    height:80px;
+    background:#f6efe4;
+    border-radius:50%;
+    position:absolute;
+    top:-40px;
+    left:50%;
+    transform:translateX(-50%);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:30px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.08);
+}
+
+.content h2{
+    margin-top:25px;
+    font-size:52px;
+    font-family:'Playfair Display',serif;
+    color:#23170f;
+}
+
+.tag{
+    font-family:'Caveat',cursive;
+    color:#6b5a49;
+    font-size:32px;
+    margin:5px 0 20px;
+}
+
+.content p{
+    color:#666;
+    line-height:1.8;
+    font-size:15px;
+    margin-bottom:25px;
+}
+
+/* BUTTON */
+
+.content button{
+    border:none;
+    background:#556b2f;
+    color:white;
+    padding:15px 35px;
+    border-radius:50px;
+    font-size:14px;
+    cursor:pointer;
+    transition:0.3s;
+    letter-spacing:1px;
+}
+
+.content button:hover{
+    background:#6d8440;
+    transform:scale(1.05);
+}
+
+/* FOOTER TEXT */
+
+.bottom-text{
+    text-align:center;
+    margin-top:60px;
+    font-family:'Caveat',cursive;
+    font-size:45px;
+    color:#8b755f;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:1300px){
+
+.cards{
+    grid-template-columns:repeat(2,1fr);
+}
+
+}
+
+@media(max-width:768px){
+
+nav{
+    flex-direction:column;
+    gap:20px;
+    padding:25px;
+}
+
+nav ul{
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+}
+
+.heading h1{
+    font-size:70px;
+}
+
+.cards{
+    grid-template-columns:1fr;
+}
+
+.city-guide{
+    padding:20px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav>
+
+<div class="logo">Wanderlust</div>
+
+<ul>
+<li><a href="#">HOME</a></li>
+
+<li><a href="#">CITY GUIDE</a></li>
+<li><a href="#">GALLERY</a></li>
+
+</ul>
+
+</nav>
+
+<!-- CITY GUIDE -->
+
+<section class="city-guide">
+
+<div class="heading">
+
+<span>Explore The World</span>
+
+<h1>CITY GUIDE</h1>
+
+<p>Your journey begins here. Discover iconic cities and create memories.</p>
+
+</div>
+
+<div class="cards">
+
+<!-- PARIS -->
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1499856871958-5b9627545d1a?q=80&w=1974&auto=format&fit=crop">
+
+<div class="content">
+
+<div class="icon">🗼</div>
+
+<h2>PARIS</h2>
+
+<div class="tag">The City of Love ♡</div>
+
+<p>
+Eiffel Tower, charming cafés, art, and timeless romance.
+</p>
+
+<button>EXPLORE GUIDE</button>
+
+</div>
+
+</div>
+
+<!-- TAJ MAHAL -->
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1564507592333-c60657eea523?q=80&w=1974&auto=format&fit=crop">
+
+<div class="content">
+
+<div class="icon">🕌</div>
+
+<h2>TAJ MAHAL</h2>
+
+<div class="tag">A Symbol of Love ♡</div>
+
+<p>
+A timeless wonder in Agra that tells a story of eternal love.
+</p>
+
+<button>EXPLORE GUIDE</button>
+
+</div>
+
+</div>
+
+<!-- TOKYO -->
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1542051841857-5f90071e7989?q=80&w=1974&auto=format&fit=crop">
+
+<div class="content">
+
+<div class="icon">🗾</div>
+
+<h2>TOKYO</h2>
+
+<div class="tag">Tradition Meets Future ♡</div>
+
+<p>
+Neon lights, anime culture, sushi, and endless energy.
+</p>
+
+<button>EXPLORE GUIDE</button>
+
+</div>
+
+</div>
+
+<!-- NEW YORK -->
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1499092346589-b9b6be3e94b2?q=80&w=1974&auto=format&fit=crop">
+
+<div class="content">
+
+<div class="icon">🗽</div>
+
+<h2>NEW YORK</h2>
+
+<div class="tag">The City That Never Sleeps ♡</div>
+
+<p>
+Skyscrapers, Times Square, and a city full of dreams.
+</p>
+
+<button>EXPLORE GUIDE</button>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="bottom-text">
+Collect Moments, Not Things ♡
+</div>
+
+</section>
+
+</body>
+</html>

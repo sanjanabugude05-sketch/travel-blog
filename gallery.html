@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Gallery</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Playfair+Display:wght@500;700&family=Caveat:wght@700&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+margin:0;
+font-family:Poppins;
+background:#f7f3ed;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+padding:30px 80px;
+background:#556b2f;
+}
+
+.logo{
+color:white;
+font-size:45px;
+font-family:Caveat;
+}
+
+nav ul{
+display:flex;
+gap:35px;
+list-style:none;
+}
+
+nav ul li a{
+color:white;
+text-decoration:none;
+}
+
+.title{
+text-align:center;
+margin:50px;
+}
+
+.title h1{
+font-size:70px;
+font-family:'Playfair Display';
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:25px;
+padding:40px 80px;
+}
+
+.card{
+background:white;
+padding:12px;
+border-radius:20px;
+box-shadow:0 10px 30px rgba(0,0,0,0.1);
+}
+
+.card img{
+width:100%;
+height:350px;
+object-fit:cover;
+border-radius:15px;
+}
+
+.card h3{
+text-align:center;
+font-family:Caveat;
+font-size:32px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">Wanderlust</div>
+
+<ul>
+<li><a href="index.html">HOME</a></li>
+<li><a href="gallery.html">GALLERY</a></li>
+<li><a href="cityguide.html">CITY GUIDE</a></li>
+<li><a href="itinerary.html">ITINERARY</a></li>
+</ul>
+
+</nav>
+
+<div class="title">
+
+<h1>Gallery</h1>
+
+</div>
+
+<div class="gallery">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1974&auto=format&fit=crop">
+<h3>Into The Wild</h3>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1494526585095-c41746248156?q=80&w=1974&auto=format&fit=crop">
+<h3>Charming Streets</h3>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1974&auto=format&fit=crop">
+<h3>Peace Found</h3>
+</div>
+
+</div>
+
+</body>
+</html>
